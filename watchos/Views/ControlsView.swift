@@ -34,6 +34,7 @@ struct ControlsView: View {
         }
         .buttonStyle(.bordered)
         .buttonBorderShape(.circle)
+        .controlSize(.mini)   // small buttons, so the board gets the screen
         .labelStyle(.iconOnly)
         .font(.system(size: 13))
     }
