@@ -1,14 +1,14 @@
-# Conway Technical Whitepaper
+# Sockeye Technical Whitepaper
 
 **v1.0.0** | September 2026
 
 Game of Life on a bounded grid always ends the same way: gliders and other
 travelling patterns hit a wall and die, which is a dull way to watch a
-cellular automaton run. Conway is Conway's Game of Life on a toroidal grid,
+cellular automaton run. Sockeye is Conway's Game of Life on a toroidal grid,
 so nothing dies at an edge, for web, iOS and macOS. No accounts, no network,
 no storage, because the whole thing is a grid of booleans and a step
 function; there is nothing here worth an account. Live at
-[toroid.heyitsmejosh.com](https://toroid.heyitsmejosh.com).
+[sockeye.jaybulb.com](https://sockeye.jaybulb.com).
 
 ## Engine
 

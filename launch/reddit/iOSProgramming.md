@@ -1,7 +1,7 @@
 Note: requires "Show and Tell" flair. Safest to post in the weekly self-promo thread if one is pinned; check before a standalone post.
 
 ## Title
-[Show and Tell] Toroid: Conway's Game of Life with a wrapping board, SwiftUI, no backend
+[Show and Tell] Sockeye: Conway's Game of Life with a wrapping board, SwiftUI, no backend
 
 ## Body
 
@@ -11,6 +11,6 @@ The engine is a pure Swift function, `step(grid) -> grid`, shared as source betw
 
 No accounts, no network access, no analytics. Built with xcodegen and SwiftUI, no third-party dependencies.
 
-Free on the App Store, and there's a free web version at toroid.jaybulb.com if you want to try it before buying: apps.apple.com/app/id6806324937
+Free on the App Store, and there's a free web version at sockeye.jaybulb.com if you want to try it before buying: apps.apple.com/app/id6806324937
 
 Happy to talk through the wrap math or the watchOS port if anyone's curious.

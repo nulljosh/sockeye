@@ -1,4 +1,4 @@
-name: toroid Tests
+name: sockeye Tests
 on:
   push:
     branches: [main]
@@ -41,7 +41,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: brew install --quiet xcodegen && (cd ios && xcodegen generate) && cd macos && xcodegen generate
-      - name: Buy Toroid Pro on an iPhone
+      - name: Buy Sockeye Pro on an iPhone
         run: |
           xcodebuild test -project ios/Conway.xcodeproj -scheme Conway -destination 'platform=iOS Simulator,name=iPhone 17 Pro Max,OS=26.2' -resultBundlePath pro.xcresult -test-timeouts-enabled YES -maximum-test-execution-time-allowance 420 CODE_SIGN_IDENTITY=- > build.log 2>&1 || { grep -E "error:|Test Case.*failed" build.log | sort -u | head -30; tail -20 build.log; exit 1; }
           grep -E "Test Case.*(passed|failed)|Executed" build.log | tail -5

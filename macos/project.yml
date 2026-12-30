@@ -20,9 +20,9 @@ targets:
       - path: ../ios/Conway/Life.swift
       - path: ../ios/Conway/ContentView.swift
       - path: ../ios/Conway/AppPro.swift
-      - path: ../ios/Conway/ToroidPro.swift
+      - path: ../ios/Conway/SockeyePro.swift
       - path: Conway/ConwayApp.swift
-      - path: ../Toroid.icon
+      - path: ../Sockeye.icon
       - path: Assets.xcassets
         buildPhase: resources
     settings:
@@ -30,7 +30,7 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.heyitsmejosh.conway
         INFOPLIST_FILE: Conway/Info.plist
         GENERATE_INFOPLIST_FILE: NO
-        ASSETCATALOG_COMPILER_APPICON_NAME: Toroid
+        ASSETCATALOG_COMPILER_APPICON_NAME: Sockeye
         DEVELOPMENT_TEAM: QMM486NPYC
         CODE_SIGN_STYLE: Automatic
         CODE_SIGN_ENTITLEMENTS: Conway.entitlements

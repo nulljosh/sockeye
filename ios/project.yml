@@ -13,7 +13,7 @@ settings:
 
 targets:
   # The watch app, inside the iPhone app.
-  ToroidWatch:
+  SockeyeWatch:
     type: application
     platform: watchOS
     deploymentTarget: "10.0"
@@ -22,10 +22,10 @@ targets:
         excludes: ["*.xcodeproj", "*.yml", "*.md", "*.svg", "*.entitlements", "Checks"]
     settings:
       base:
-        PRODUCT_NAME: Toroid
+        PRODUCT_NAME: Sockeye
         PRODUCT_BUNDLE_IDENTIFIER: com.heyitsmejosh.conway.watchos
         GENERATE_INFOPLIST_FILE: YES
-        INFOPLIST_KEY_CFBundleDisplayName: Toroid
+        INFOPLIST_KEY_CFBundleDisplayName: Sockeye
         INFOPLIST_KEY_WKCompanionAppBundleIdentifier: com.heyitsmejosh.conway
         INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp: YES
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
@@ -38,7 +38,7 @@ targets:
     platform: iOS
     sources:
       - path: Conway
-      - path: ../Toroid.icon
+      - path: ../Sockeye.icon
       - path: Assets.xcassets
         buildPhase: resources
     settings:
@@ -47,23 +47,23 @@ targets:
         INFOPLIST_FILE: Conway/Info.plist
         GENERATE_INFOPLIST_FILE: NO
         TARGETED_DEVICE_FAMILY: "1,2"
-        ASSETCATALOG_COMPILER_APPICON_NAME: Toroid
+        ASSETCATALOG_COMPILER_APPICON_NAME: Sockeye
         DEVELOPMENT_TEAM: QMM486NPYC
         CODE_SIGN_STYLE: Automatic
         # Without an entitlements file the signed bundle carries no
         # application-identifier while the embedded profile does — ITMS-90886.
         CODE_SIGN_ENTITLEMENTS: Conway.entitlements
     dependencies:
-      - target: ToroidWatch
+      - target: SockeyeWatch
 
-  # Buys Toroid Pro from a local test store. Run by .github/workflows/test.yml.
-  ToroidUITests:
+  # Buys Sockeye Pro from a local test store. Run by .github/workflows/test.yml.
+  SockeyeUITests:
     type: bundle.ui-testing
     platform: iOS
     sources:
       - path: UITests
         excludes: ["*.storekit"]
-      - path: UITests/Toroid.storekit
+      - path: UITests/Sockeye.storekit
         buildPhase: resources
     dependencies:
       - target: Conway
@@ -78,9 +78,9 @@ schemes:
     build:
       targets:
         Conway: all
-        ToroidUITests: [test]
+        SockeyeUITests: [test]
     test:
-      targets: [ToroidUITests]
+      targets: [SockeyeUITests]
     run:
       config: Debug
     archive:

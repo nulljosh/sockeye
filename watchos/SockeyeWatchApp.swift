@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct ToroidWatchApp: App {
+struct SockeyeWatchApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()

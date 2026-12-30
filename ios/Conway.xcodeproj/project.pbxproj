@@ -7,40 +7,39 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		1D1CB095B9F082FF8AAA145E /* ToroidWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92A56363974EC401883433C0 /* ToroidWatchApp.swift */; };
-		297CF5C2C377BF9331B9DC71 /* Toroid.icon in Resources */ = {isa = PBXBuildFile; fileRef = 787AC048D617BCB0C933F5E1 /* Toroid.icon */; };
-		2CF228207C164DC33CAABC8E /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32A48D5CD70F97AF17A0F90D /* main.swift */; };
+		128D9C0C0F9DA881D6638A0B /* GridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07248090E73D765311B57E83 /* GridView.swift */; };
 		2D736E927BEF03091966643C /* ConwayApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69BDC207D72D0B276C4ECFE7 /* ConwayApp.swift */; };
-		5253EA798B8C3A27224836DF /* Board.swift in Sources */ = {isa = PBXBuildFile; fileRef = 063DDE4226FE67F5AD4AC963 /* Board.swift */; };
-		5A2E412F7147321FA5348DC4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D525B7F1F0725A0A13A999EE /* ContentView.swift */; };
-		61E0E8C094BDBBE4E67DC7BB /* Life.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2663F12535D2316046EB5A2 /* Life.swift */; };
+		335C5BDACDC2AD13943D4B9D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 599BDFD243A481FF3FE51564 /* Assets.xcassets */; };
+		4AA15F957C768B124D58B94A /* SockeyeWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9657CA800C1457C4DADF1295 /* SockeyeWatchApp.swift */; };
+		5A951A1E98F44BC3CF49A236 /* SockeyePro.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73950A4B3183127F99EFC76 /* SockeyePro.swift */; };
+		61C4ED9B59661EBCA1D1DDBC /* Life.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2663F12535D2316046EB5A2 /* Life.swift */; };
 		6285CE93F7FF32C6AB41774A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C40F3199597B3F034156A870 /* Assets.xcassets */; };
-		6CB5B44178A24789369C7755 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 599BDFD243A481FF3FE51564 /* Assets.xcassets */; };
-		77227B64CDF09E5120417B22 /* GridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07248090E73D765311B57E83 /* GridView.swift */; };
-		8C5BB5E495685119731AD2B5 /* ControlsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 213360F1F39211A5C7BCD20E /* ControlsView.swift */; };
+		7D681F0D6BEC2B6C626B4D20 /* PaywallTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 650CFD006E51E44B8CBFBCE3 /* PaywallTests.swift */; };
+		8DA3E7AAB16B108DEB6205F8 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D525B7F1F0725A0A13A999EE /* ContentView.swift */; };
+		8E47E3B8D61CCCADF2293B09 /* Sockeye.icon in Resources */ = {isa = PBXBuildFile; fileRef = 6EAB3404BE73832C91648F14 /* Sockeye.icon */; };
 		9CA6AE33CF6EAD6932DFBFD6 /* Life.swift in Sources */ = {isa = PBXBuildFile; fileRef = FADFBED87E82432F92CBB2E4 /* Life.swift */; };
-		9E95CB45522C9149BC06F44D /* Toroid.storekit in Resources */ = {isa = PBXBuildFile; fileRef = BFC90D7F6F82B26507E8005A /* Toroid.storekit */; };
-		A01E87EBFC976CFDA9FD4D18 /* ToroidWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 9B9443820FEA3228470E0EC5 /* ToroidWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AD78CE80EBB87312AB5FF208 /* ControlsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 213360F1F39211A5C7BCD20E /* ControlsView.swift */; };
 		BC6B5650394D0D308310E230 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1E6CC21DA10123070E9D6F7 /* ContentView.swift */; };
+		C1B3758BCBADCE71EE0DCD9A /* SockeyeWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = EF0518D1613E8BFE4B54BA49 /* SockeyeWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		C37C0076AFF9500D55D2ECBE /* AppPro.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12874D16DB337937DD285DB7 /* AppPro.swift */; };
-		E08D43F541C06220CCFF58EA /* PaywallTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 650CFD006E51E44B8CBFBCE3 /* PaywallTests.swift */; };
-		FBB9525B9EB26490168917E4 /* ToroidPro.swift in Sources */ = {isa = PBXBuildFile; fileRef = 802776B79878914B9A3BB85E /* ToroidPro.swift */; };
+		E150A0F15ED5A4E21E857090 /* Board.swift in Sources */ = {isa = PBXBuildFile; fileRef = 063DDE4226FE67F5AD4AC963 /* Board.swift */; };
+		F0B6BCDDED557D9C25B25DA3 /* Sockeye.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 2762D585F29D4CCB76A08FDC /* Sockeye.storekit */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		1A7B23F22287EBD7B2BB578C /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 58452514B21C187C66D772D2 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = F2587C9DA2A8416675667C57;
-			remoteInfo = ToroidWatch;
-		};
-		C9AC78C29B73F80C36443188 /* PBXContainerItemProxy */ = {
+		523E111D4C8F910C3CBFA5D6 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 58452514B21C187C66D772D2 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 252D33E2B156E03F7FB830F3;
 			remoteInfo = Conway;
+		};
+		DBAEB7126A053024E94770CA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 58452514B21C187C66D772D2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BE8071A911078DFCBEE11735;
+			remoteInfo = SockeyeWatch;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -51,7 +50,7 @@
 			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
 			dstSubfolderSpec = 16;
 			files = (
-				A01E87EBFC976CFDA9FD4D18 /* ToroidWatch.app in Embed Watch Content */,
+				C1B3758BCBADCE71EE0DCD9A /* SockeyeWatch.app in Embed Watch Content */,
 			);
 			name = "Embed Watch Content";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -63,22 +62,21 @@
 		07248090E73D765311B57E83 /* GridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridView.swift; sourceTree = "<group>"; };
 		12874D16DB337937DD285DB7 /* AppPro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPro.swift; sourceTree = "<group>"; };
 		213360F1F39211A5C7BCD20E /* ControlsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlsView.swift; sourceTree = "<group>"; };
-		32A48D5CD70F97AF17A0F90D /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		2762D585F29D4CCB76A08FDC /* Sockeye.storekit */ = {isa = PBXFileReference; path = Sockeye.storekit; sourceTree = "<group>"; };
+		56AC3FB8985C7244A3DE2525 /* SockeyeUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SockeyeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		599BDFD243A481FF3FE51564 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		650CFD006E51E44B8CBFBCE3 /* PaywallTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallTests.swift; sourceTree = "<group>"; };
 		69BDC207D72D0B276C4ECFE7 /* ConwayApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConwayApp.swift; sourceTree = "<group>"; };
-		787AC048D617BCB0C933F5E1 /* Toroid.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = Toroid.icon; sourceTree = "<group>"; };
-		7DF486FE6C2487C345E51C61 /* ToroidUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ToroidUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		802776B79878914B9A3BB85E /* ToroidPro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToroidPro.swift; sourceTree = "<group>"; };
-		92A56363974EC401883433C0 /* ToroidWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToroidWatchApp.swift; sourceTree = "<group>"; };
-		9B9443820FEA3228470E0EC5 /* ToroidWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ToroidWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6EAB3404BE73832C91648F14 /* Sockeye.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = Sockeye.icon; sourceTree = "<group>"; };
+		9657CA800C1457C4DADF1295 /* SockeyeWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SockeyeWatchApp.swift; sourceTree = "<group>"; };
+		A73950A4B3183127F99EFC76 /* SockeyePro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SockeyePro.swift; sourceTree = "<group>"; };
 		B2663F12535D2316046EB5A2 /* Life.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Life.swift; sourceTree = "<group>"; };
 		BA70EF4FADF724C3FE8DADBA /* Conway.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Conway.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		BFC90D7F6F82B26507E8005A /* Toroid.storekit */ = {isa = PBXFileReference; path = Toroid.storekit; sourceTree = "<group>"; };
 		C40F3199597B3F034156A870 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		CBDCC437DB312AC1EC410689 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		D1E6CC21DA10123070E9D6F7 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		D525B7F1F0725A0A13A999EE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		EF0518D1613E8BFE4B54BA49 /* SockeyeWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SockeyeWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		FADFBED87E82432F92CBB2E4 /* Life.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Life.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -88,8 +86,7 @@
 			children = (
 				599BDFD243A481FF3FE51564 /* Assets.xcassets */,
 				D525B7F1F0725A0A13A999EE /* ContentView.swift */,
-				92A56363974EC401883433C0 /* ToroidWatchApp.swift */,
-				8B6C008728FCEA9A6A295F21 /* Checks */,
+				9657CA800C1457C4DADF1295 /* SockeyeWatchApp.swift */,
 				CE3C61CF42EEB2A4CEB87869 /* Models */,
 				77E3C164A762CF5A72C29413 /* Views */,
 			);
@@ -101,7 +98,7 @@
 			isa = PBXGroup;
 			children = (
 				650CFD006E51E44B8CBFBCE3 /* PaywallTests.swift */,
-				BFC90D7F6F82B26507E8005A /* Toroid.storekit */,
+				2762D585F29D4CCB76A08FDC /* Sockeye.storekit */,
 			);
 			path = UITests;
 			sourceTree = "<group>";
@@ -109,7 +106,7 @@
 		3DE3A2BD94CB215539509A2A /* toroid */ = {
 			isa = PBXGroup;
 			children = (
-				787AC048D617BCB0C933F5E1 /* Toroid.icon */,
+				6EAB3404BE73832C91648F14 /* Sockeye.icon */,
 			);
 			name = toroid;
 			path = ..;
@@ -119,8 +116,8 @@
 			isa = PBXGroup;
 			children = (
 				BA70EF4FADF724C3FE8DADBA /* Conway.app */,
-				7DF486FE6C2487C345E51C61 /* ToroidUITests.xctest */,
-				9B9443820FEA3228470E0EC5 /* ToroidWatch.app */,
+				56AC3FB8985C7244A3DE2525 /* SockeyeUITests.xctest */,
+				EF0518D1613E8BFE4B54BA49 /* SockeyeWatch.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -132,14 +129,6 @@
 				07248090E73D765311B57E83 /* GridView.swift */,
 			);
 			path = Views;
-			sourceTree = "<group>";
-		};
-		8B6C008728FCEA9A6A295F21 /* Checks */ = {
-			isa = PBXGroup;
-			children = (
-				32A48D5CD70F97AF17A0F90D /* main.swift */,
-			);
-			path = Checks;
 			sourceTree = "<group>";
 		};
 		CE3C61CF42EEB2A4CEB87869 /* Models */ = {
@@ -159,7 +148,7 @@
 				69BDC207D72D0B276C4ECFE7 /* ConwayApp.swift */,
 				CBDCC437DB312AC1EC410689 /* Info.plist */,
 				FADFBED87E82432F92CBB2E4 /* Life.swift */,
-				802776B79878914B9A3BB85E /* ToroidPro.swift */,
+				A73950A4B3183127F99EFC76 /* SockeyePro.swift */,
 			);
 			path = Conway;
 			sourceTree = "<group>";
@@ -179,23 +168,23 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		044663FAA2CEA9CFE0218EFD /* ToroidUITests */ = {
+		10F584BFE8C21EBA319E4275 /* SockeyeUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 62F55EC1530C508DB943D83A /* Build configuration list for PBXNativeTarget "ToroidUITests" */;
+			buildConfigurationList = 2CC8869BCC57E047F6C8608C /* Build configuration list for PBXNativeTarget "SockeyeUITests" */;
 			buildPhases = (
-				BB2A141C5B7A0B84A0864B63 /* Sources */,
-				21BA4836AA9359695A3B89C7 /* Resources */,
+				6F4B39B2176ABC56C4EB9A43 /* Sources */,
+				23431D869D4CBC39188719BE /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				952E757B64EABDA7BEFCCE81 /* PBXTargetDependency */,
+				901A371C9F21BB0B30E5EC2D /* PBXTargetDependency */,
 			);
-			name = ToroidUITests;
+			name = SockeyeUITests;
 			packageProductDependencies = (
 			);
-			productName = ToroidUITests;
-			productReference = 7DF486FE6C2487C345E51C61 /* ToroidUITests.xctest */;
+			productName = SockeyeUITests;
+			productReference = 56AC3FB8985C7244A3DE2525 /* SockeyeUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 		252D33E2B156E03F7FB830F3 /* Conway */ = {
@@ -209,7 +198,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				98F017BD93AB762010A31567 /* PBXTargetDependency */,
+				4F4109D199362814958D39A9 /* PBXTargetDependency */,
 			);
 			name = Conway;
 			packageProductDependencies = (
@@ -218,22 +207,22 @@
 			productReference = BA70EF4FADF724C3FE8DADBA /* Conway.app */;
 			productType = "com.apple.product-type.application";
 		};
-		F2587C9DA2A8416675667C57 /* ToroidWatch */ = {
+		BE8071A911078DFCBEE11735 /* SockeyeWatch */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 4FE786DCC277A55DCAA0C35A /* Build configuration list for PBXNativeTarget "ToroidWatch" */;
+			buildConfigurationList = CA2A6B889D73BE0412F63E75 /* Build configuration list for PBXNativeTarget "SockeyeWatch" */;
 			buildPhases = (
-				589BF5EF826D3694FD871239 /* Sources */,
-				AA6CF6DCB7D201E673E20426 /* Resources */,
+				1E6BE48E016E0D3146E36D3F /* Sources */,
+				0A3CD9D214CC2962CCCD6231 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			name = ToroidWatch;
+			name = SockeyeWatch;
 			packageProductDependencies = (
 			);
-			productName = ToroidWatch;
-			productReference = 9B9443820FEA3228470E0EC5 /* ToroidWatch.app */;
+			productName = SockeyeWatch;
+			productReference = EF0518D1613E8BFE4B54BA49 /* SockeyeWatch.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -245,14 +234,14 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
-					044663FAA2CEA9CFE0218EFD = {
+					10F584BFE8C21EBA319E4275 = {
 						TestTargetID = 252D33E2B156E03F7FB830F3;
 					};
 					252D33E2B156E03F7FB830F3 = {
 						DevelopmentTeam = QMM486NPYC;
 						ProvisioningStyle = Automatic;
 					};
-					F2587C9DA2A8416675667C57 = {
+					BE8071A911078DFCBEE11735 = {
 						DevelopmentTeam = QMM486NPYC;
 						ProvisioningStyle = Automatic;
 					};
@@ -272,27 +261,27 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				F2587C9DA2A8416675667C57 /* ToroidWatch */,
+				BE8071A911078DFCBEE11735 /* SockeyeWatch */,
 				252D33E2B156E03F7FB830F3 /* Conway */,
-				044663FAA2CEA9CFE0218EFD /* ToroidUITests */,
+				10F584BFE8C21EBA319E4275 /* SockeyeUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		21BA4836AA9359695A3B89C7 /* Resources */ = {
+		0A3CD9D214CC2962CCCD6231 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9E95CB45522C9149BC06F44D /* Toroid.storekit in Resources */,
+				335C5BDACDC2AD13943D4B9D /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		AA6CF6DCB7D201E673E20426 /* Resources */ = {
+		23431D869D4CBC39188719BE /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				6CB5B44178A24789369C7755 /* Assets.xcassets in Resources */,
+				F0B6BCDDED557D9C25B25DA3 /* Sockeye.storekit in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -301,32 +290,31 @@
 			buildActionMask = 2147483647;
 			files = (
 				6285CE93F7FF32C6AB41774A /* Assets.xcassets in Resources */,
-				297CF5C2C377BF9331B9DC71 /* Toroid.icon in Resources */,
+				8E47E3B8D61CCCADF2293B09 /* Sockeye.icon in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		589BF5EF826D3694FD871239 /* Sources */ = {
+		1E6BE48E016E0D3146E36D3F /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				5253EA798B8C3A27224836DF /* Board.swift in Sources */,
-				5A2E412F7147321FA5348DC4 /* ContentView.swift in Sources */,
-				8C5BB5E495685119731AD2B5 /* ControlsView.swift in Sources */,
-				77227B64CDF09E5120417B22 /* GridView.swift in Sources */,
-				61E0E8C094BDBBE4E67DC7BB /* Life.swift in Sources */,
-				1D1CB095B9F082FF8AAA145E /* ToroidWatchApp.swift in Sources */,
-				2CF228207C164DC33CAABC8E /* main.swift in Sources */,
+				E150A0F15ED5A4E21E857090 /* Board.swift in Sources */,
+				8DA3E7AAB16B108DEB6205F8 /* ContentView.swift in Sources */,
+				AD78CE80EBB87312AB5FF208 /* ControlsView.swift in Sources */,
+				128D9C0C0F9DA881D6638A0B /* GridView.swift in Sources */,
+				61C4ED9B59661EBCA1D1DDBC /* Life.swift in Sources */,
+				4AA15F957C768B124D58B94A /* SockeyeWatchApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		BB2A141C5B7A0B84A0864B63 /* Sources */ = {
+		6F4B39B2176ABC56C4EB9A43 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E08D43F541C06220CCFF58EA /* PaywallTests.swift in Sources */,
+				7D681F0D6BEC2B6C626B4D20 /* PaywallTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -338,30 +326,49 @@
 				BC6B5650394D0D308310E230 /* ContentView.swift in Sources */,
 				2D736E927BEF03091966643C /* ConwayApp.swift in Sources */,
 				9CA6AE33CF6EAD6932DFBFD6 /* Life.swift in Sources */,
-				FBB9525B9EB26490168917E4 /* ToroidPro.swift in Sources */,
+				5A951A1E98F44BC3CF49A236 /* SockeyePro.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		952E757B64EABDA7BEFCCE81 /* PBXTargetDependency */ = {
+		4F4109D199362814958D39A9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BE8071A911078DFCBEE11735 /* SockeyeWatch */;
+			targetProxy = DBAEB7126A053024E94770CA /* PBXContainerItemProxy */;
+		};
+		901A371C9F21BB0B30E5EC2D /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 252D33E2B156E03F7FB830F3 /* Conway */;
-			targetProxy = C9AC78C29B73F80C36443188 /* PBXContainerItemProxy */;
-		};
-		98F017BD93AB762010A31567 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = F2587C9DA2A8416675667C57 /* ToroidWatch */;
-			targetProxy = 1A7B23F22287EBD7B2BB578C /* PBXContainerItemProxy */;
+			targetProxy = 523E111D4C8F910C3CBFA5D6 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		028DF8CEF644DE982C40A1D4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QMM486NPYC;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Sockeye;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.heyitsmejosh.conway;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.heyitsmejosh.conway.watchos;
+				PRODUCT_NAME = Sockeye;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
 		35E6B474AA75B0D30AF1083E /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = Toroid;
+				ASSETCATALOG_COMPILER_APPICON_NAME = Sockeye;
 				CODE_SIGN_ENTITLEMENTS = Conway.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
@@ -381,7 +388,7 @@
 		59FE752151DBBA944C6D78A1 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = Toroid;
+				ASSETCATALOG_COMPILER_APPICON_NAME = Sockeye;
 				CODE_SIGN_ENTITLEMENTS = Conway.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
@@ -398,7 +405,7 @@
 			};
 			name = Debug;
 		};
-		5A814DF0D4B8155DA1330800 /* Release */ = {
+		5A1233EF023633E0C70A2C86 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
@@ -414,25 +421,6 @@
 				TEST_TARGET_NAME = Conway;
 			};
 			name = Release;
-		};
-		6F5F823D02A1C924340CDDD7 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = QMM486NPYC;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = Toroid;
-				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.heyitsmejosh.conway;
-				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = com.heyitsmejosh.conway.watchos;
-				PRODUCT_NAME = Toroid;
-				SDKROOT = watchos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = 4;
-				WATCHOS_DEPLOYMENT_TARGET = 10.0;
-			};
-			name = Debug;
 		};
 		7FFCD9D5420CEE2DF057C6B2 /* Release */ = {
 			isa = XCBuildConfiguration;
@@ -490,42 +478,6 @@
 				SWIFT_VERSION = 5.9;
 			};
 			name = Release;
-		};
-		89331530412950B53009791A /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = QMM486NPYC;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = Toroid;
-				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.heyitsmejosh.conway;
-				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = com.heyitsmejosh.conway.watchos;
-				PRODUCT_NAME = Toroid;
-				SDKROOT = watchos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = 4;
-				WATCHOS_DEPLOYMENT_TARGET = 10.0;
-			};
-			name = Release;
-		};
-		D5342EF7D7D477B5CF9EF0CF /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				GENERATE_INFOPLIST_FILE = YES;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.heyitsmejosh.conway.uitests;
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = Conway;
-			};
-			name = Debug;
 		};
 		D9C6D22148819429B5568440 /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -591,23 +543,50 @@
 			};
 			name = Debug;
 		};
+		F230E0DF4CE084F2DCF42CA2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.heyitsmejosh.conway.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Conway;
+			};
+			name = Debug;
+		};
+		FC17F03216AB2A69287388B0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QMM486NPYC;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Sockeye;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.heyitsmejosh.conway;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.heyitsmejosh.conway.watchos;
+				PRODUCT_NAME = Sockeye;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		4FE786DCC277A55DCAA0C35A /* Build configuration list for PBXNativeTarget "ToroidWatch" */ = {
+		2CC8869BCC57E047F6C8608C /* Build configuration list for PBXNativeTarget "SockeyeUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				6F5F823D02A1C924340CDDD7 /* Debug */,
-				89331530412950B53009791A /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Debug;
-		};
-		62F55EC1530C508DB943D83A /* Build configuration list for PBXNativeTarget "ToroidUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				D5342EF7D7D477B5CF9EF0CF /* Debug */,
-				5A814DF0D4B8155DA1330800 /* Release */,
+				F230E0DF4CE084F2DCF42CA2 /* Debug */,
+				5A1233EF023633E0C70A2C86 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
@@ -626,6 +605,15 @@
 			buildConfigurations = (
 				D9C6D22148819429B5568440 /* Debug */,
 				7FFCD9D5420CEE2DF057C6B2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CA2A6B889D73BE0412F63E75 /* Build configuration list for PBXNativeTarget "SockeyeWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				028DF8CEF644DE982C40A1D4 /* Debug */,
+				FC17F03216AB2A69287388B0 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

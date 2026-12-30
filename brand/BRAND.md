@@ -1,11 +1,11 @@
-# Toroid brand kit and design system
+# Sockeye brand kit and design system
 
 A glider: five cells that cross the board forever, and on a torus never fall off the edge.
 
 ## The mark
 One bold flat white glyph on an accent gradient tile. No text, no outline, no emblem.
 
-- `../Toroid.icon` is the source of truth (Icon Composer). Light and dark fills are set in it.
+- `../Sockeye.icon` is the source of truth (Icon Composer). Light and dark fills are set in it.
 - `../icon.svg` is the flat copy for READMEs (shown at 80 px). `icon-1024.png` is the App Store icon, no alpha.
 - `mark.svg` is the glyph alone in `currentColor` for your own background.
 - Clear space equal to the width of the glyph's thickest stroke. Smallest size 16 px.
@@ -32,4 +32,4 @@ The system font: `-apple-system, BlinkMacSystemFont, "SF Pro Text", Lato, "Helve
 - Controls are 48 points tall capsules, one height in a row. Focus is a 4 point ring at 30 percent accent.
 - Motion is 0.2 s ease and honours reduced motion.
 
-The live page is [toroid.jaybulb.com/brand](https://toroid.jaybulb.com/brand/). `tokens.css` holds the app's accent. Everything else comes from the shared token file.
+The live page is [sockeye.jaybulb.com/brand](https://sockeye.jaybulb.com/brand/). `tokens.css` holds the app's accent. Everything else comes from the shared token file.

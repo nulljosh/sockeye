@@ -1,4 +1,7 @@
-# Conway, roadmap
+# Sockeye, roadmap
+
+Renamed from Toroid on 2026-12-30 (Apple accepted the name on the 1.1.0 draft). Kept on old names on purpose: bundle id
+`com.heyitsmejosh.conway`, Pages project `conway`, profiles "Toroid AppStore" / "Toroid Mac AppStore". History below says Toroid.
 
 App Store listing name is **Toroid** (Conway was taken). ASC app id `6806324937`,
 bundle `com.heyitsmejosh.conway`, profiles "Toroid AppStore" / "Toroid Mac AppStore".
@@ -55,14 +58,14 @@ bundle `com.heyitsmejosh.conway`, profiles "Toroid AppStore" / "Toroid Mac AppSt
 - [x] Landing page refresh: cool greys in light and dark, plainer words, App Store button
 
 ## Ingested 2026-12-17
-- [ ] (Note "Toroid") New name. Asked again, same as the 2026-11-14 item.
+- [x] (Note "Toroid") New name. Asked again, same as the 2026-11-14 item.
 
 ## 1.1.0: Toroid Pro
 - [ ] Built: six more rules and board colours. Submit in its turn (one submission a week)
-- [ ] Joshua wants a new name (asked twice). Settle it before submitting, or the plans and store text say Toroid Pro
+- [x] New name: Sockeye. Plans and store text renamed too
 - [x] The other rules on the web too
 
 ## Ingested 2026-12-19
-- [ ] (Note "Toroid") Needs a better name. Third ask, same as the 2026-11-14 and 2026-12-17 items.
+- [x] (Note "Toroid") Needs a better name. Third ask, same as the 2026-11-14 and 2026-12-17 items.
 - [x] (Note "Toroid") Better integration, simulations and tests. Taken to mean: every engine has checks,
   `life.test.js` fails if the engines' patterns or rules differ, and long runs are checked against known answers.

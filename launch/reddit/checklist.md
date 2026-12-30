@@ -1,4 +1,4 @@
-# Reddit checklist, Toroid
+# Reddit checklist, Sockeye
 
 | Subreddit | Fits because | Gate | File |
 |---|---|---|---|
@@ -9,4 +9,4 @@
 
 Joshua needs to check his account's karma and age before posting to r/InternetIsBeautiful and r/iOSProgramming specifically, both are stricter about accounts that look new or promo-only. r/SideProject and r/webdev are generally forgiving. For r/iOSProgramming, check whether the sub currently has a pinned weekly self-promo thread; if so, post there instead of standalone.
 
-Not used: r/AlphaAndBetaUsers, r/BetaTestersNeeded, r/iOSBeta (Toroid is already live, not pre-launch), r/macapps and r/AndroidApps (no distinct macOS-only or Android angle beyond what iOSProgramming/webdev already cover), category niches (none fit a Game of Life app).
+Not used: r/AlphaAndBetaUsers, r/BetaTestersNeeded, r/iOSBeta (Sockeye is already live, not pre-launch), r/macapps and r/AndroidApps (no distinct macOS-only or Android angle beyond what iOSProgramming/webdev already cover), category niches (none fit a Game of Life app).

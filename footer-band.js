@@ -1,4 +1,4 @@
-// Footer band: Toroid's own things in a row (a glider, a blinker, the torus, a beehive, a block, the board), cut like a line engraving in plain 2D canvas. Faint rules
+// Footer band: Sockeye's own things in a row (a glider, a blinker, the torus, a beehive, a block, the board), cut like a line engraving in plain 2D canvas. Faint rules
 // run across the band; inside the glyphs they thicken, and thicken again on the edge facing away from the light, so the
 // glyphs look cut into the page. Drawn once per size and theme. Same engine as the Hermes landing; only the glyphs differ.
 (function () {

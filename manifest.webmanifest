@@ -1,6 +1,6 @@
 {
-  "name": "Toroid",
-  "short_name": "Toroid",
+  "name": "Sockeye",
+  "short_name": "Sockeye",
   "description": "Conway's Game of Life.",
   "start_url": "/",
   "scope": "/",
