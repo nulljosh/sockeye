@@ -28,5 +28,6 @@ struct ContentView: View {
         }
         .padding(.horizontal, 4)
         .padding(.vertical, 2)
+        .ignoresSafeArea(.container, edges: .bottom)
     }
 }
