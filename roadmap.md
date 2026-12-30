@@ -63,6 +63,7 @@ bundle `com.heyitsmejosh.conway`, profiles "Toroid AppStore" / "Toroid Mac AppSt
 ## 1.1.0: Toroid Pro
 - [ ] Built: six more rules and board colours. Submit in its turn (one submission a week)
 - [x] New name: Sockeye. Plans and store text renamed too
+- [ ] New icon, a salmon made of cells (`python3 scripts/icon.py`), in the 1.1.0 build. Joshua to keep or swap it before submitting
 - [x] The other rules on the web too
 
 ## Ingested 2026-12-19

@@ -13,7 +13,7 @@
 <meta name="description" content="Conway's Game of Life for web, iPhone, iPad and Mac. Draw a pattern, press play, watch four rules do the rest. No accounts, no network, no ads.">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="Sockeye: the Game of Life">
-<meta property="og:description" content="Draw a pattern, press play, watch four rules do the rest. Web, iOS and Mac.">
+<meta property="og:description" content="Draw a pattern, press play, watch four rules do the rest. Web, iPhone, iPad and Mac.">
 <meta property="og:type" content="website">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
@@ -21,7 +21,7 @@
 @import url("devices.css");
 /* white paper, not the shared cream (Joshua 2026-11-01); dark mode is cool grey too, the same #111 as play.html */
 @media (prefers-color-scheme: light) { :root { --color-bg: #fff; --color-bg2: #f5f5f7; --color-hairline: #e5e5ea; } }
-@media (prefers-color-scheme: dark) { :root { --color-bg: #111; --color-bg2: #1c1c1e; --color-hairline: #2c2c2e; --text2: #a1a1a6; } }
+@media (prefers-color-scheme: dark) { :root:root { --color-bg: #111; --color-bg2: #1c1c1e; --color-hairline: #2c2c2e; --text2: #a1a1a6; --bg: #111; --bg2: #1c1c1e; --text: #f5f5f7; } }
 :root{--accent:#1d5bd6;--link:#1646a8;}
 @media (prefers-color-scheme: dark){:root{--accent:#5b8cff;--link:#5b8cff;}}
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -138,7 +138,8 @@ html.js .reveal.in-view{opacity:1;transform:translateY(0);transition:opacity .6s
       <li><b>Overcrowding.</b> A live cell with more than three live neighbours dies.</li>
       <li><b>Reproduction.</b> A dead cell with exactly three live neighbours comes alive.</li>
     </ul>
-    <p>The board wraps at the edges, so a shape that walks off the right side comes back on the left.</p>
+    <p>The board wraps at the edges, so a shape that walks off the right side comes back on the left. Sockeye salmon do the same: they leave their river, cross an ocean, and come back to where they started. That is the name.</p>
+    <p>The browser version also has six other rule sets to try, from HighLife to Maze.</p>
   </section>
 
   <section class="container reveal">
@@ -153,7 +154,7 @@ html.js .reveal.in-view{opacity:1;transform:translateY(0);transition:opacity .6s
 
   <section class="container reveal">
     <h2>No accounts, no network</h2>
-    <p>Sockeye runs entirely on your device. There is no sign-in, no analytics and nothing to collect, because the game is a few hundred lines of arithmetic and never needs to talk to a server.</p>
+    <p>The app runs entirely on your device. There is no sign-in, no tracking and nothing to collect, because the game is a few hundred lines of arithmetic and never needs to talk to a server.</p>
   </section>
 
 
@@ -173,7 +174,7 @@ html.js .reveal.in-view{opacity:1;transform:translateY(0);transition:opacity .6s
 <section id="install-anywhere">
   <div class="xp-wrap">
     <h2>Install it anywhere.</h2>
-    <p class="xp-lead">On iPhone, iPad and Mac, get Sockeye from the App Store. On Windows, Linux and Android, install it straight from the browser. It gets its own window and icon, and keeps working offline.</p>
+    <p class="xp-lead">On iPhone, iPad and Mac, get Sockeye from the App Store, where it is still called Toroid until the next update. On Windows, Linux and Android, install it straight from the browser. It gets its own window and icon, and keeps working offline.</p>
     <div class="xp-grid">
     <div class="xp-card">
       <h3>iPhone &amp; iPad</h3>
@@ -230,7 +231,7 @@ html.js .reveal.in-view{opacity:1;transform:translateY(0);transition:opacity .6s
 
 </main>
 
-<footer><div class="container">Sockeye · a Game of Life implementation · <a href="privacy.html">Privacy</a> &middot; <a href="/brand/">Brand kit</a> &middot; <a href="https://jaybulb.com/docs.html#conway">Docs</a></div>  <div class="word-band" aria-hidden="true"><canvas class="word-canvas"></canvas></div>
+<footer><div class="container">Sockeye, the Game of Life &middot; <a href="privacy.html">Privacy</a> &middot; <a href="/brand/">Brand kit</a> &middot; <a href="https://jaybulb.com/docs.html#sockeye">Docs</a></div>  <div class="word-band" aria-hidden="true"><canvas class="word-canvas"></canvas></div>
 </footer>
 
 <script src="life.js"></script>
