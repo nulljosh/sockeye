@@ -54,19 +54,12 @@ bundle `com.heyitsmejosh.conway`, profiles "Toroid AppStore" / "Toroid Mac AppSt
 ## Ingested 2026-11-01
 
 ## Ingested 2026-11-14
-- [ ] (Note "Toroid") Needs a better name, and the icon needs a refresh. Both are Joshua's to choose.
-- [x] Landing page refresh: cool greys in light and dark, plainer words, App Store button
 
 ## Ingested 2026-12-17
-- [x] (Note "Toroid") New name. Asked again, same as the 2026-11-14 item.
 
 ## 1.1.0: Toroid Pro
 - [ ] Built: six more rules and board colours. Submit in its turn (one submission a week)
-- [x] New name: Sockeye. Plans and store text renamed too
 - [ ] New icon, a salmon made of cells (`python3 scripts/icon.py`), in the 1.1.0 build. Joshua to keep or swap it before submitting
-- [x] The other rules on the web too
 
 ## Ingested 2026-12-19
-- [x] (Note "Toroid") Needs a better name. Third ask, same as the 2026-11-14 and 2026-12-17 items.
-- [x] (Note "Toroid") Better integration, simulations and tests. Taken to mean: every engine has checks,
   `life.test.js` fails if the engines' patterns or rules differ, and long runs are checked against known answers.
