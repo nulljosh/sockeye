@@ -1,4 +1,4 @@
-# Launch checklist, Toroid
+# Launch checklist, Sockeye
 
 Everything in launch/ is a draft. Nothing has been posted anywhere.
 

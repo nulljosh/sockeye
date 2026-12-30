@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Toroid brand kit</title>
-<meta name="description" content="Toroid's mark, colour, type, space and components, in one page.">
+<title>Sockeye brand kit</title>
+<meta name="description" content="Sockeye's mark, colour, type, space and components, in one page.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <style>
@@ -12,6 +12,7 @@
 @import url("tokens.css");
 /* white paper, not the shared cream; dark mode keeps the shared tokens */
 @media (prefers-color-scheme: light) { :root { --color-bg: #fff; --color-bg2: #f5f5f7; --color-hairline: #e5e5ea; } }
+@media (prefers-color-scheme: dark) { :root:root { --color-hairline: #2c2c2e; --bg: #111; --bg2: #1c1c1e; --text: #f5f5f7; --text2: #a1a1a6; --border: #2c2c2e; } }
 :root { --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px; --sp-6: 32px; --sp-7: 48px; --sp-8: 64px; --sp-9: 96px; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: var(--font-body, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif); font-size: 17px; line-height: 24px; color: var(--text); background: var(--bg); -webkit-font-smoothing: antialiased; }
@@ -78,23 +79,23 @@ footer { padding: var(--sp-7) 0; text-align: center; font-size: 13px; color: var
 </style>
 </head>
 <body>
-<nav class="nav" aria-label="Main"><a href="/"><img src="/icon.svg" alt="">Toroid</a><a class="back" href="/">Back to Toroid</a></nav>
+<nav class="nav" aria-label="Main"><a href="/"><img src="/icon.svg" alt="">Sockeye</a><a class="back" href="/">Back to Sockeye</a></nav>
 <main class="wrap">
   <header>
-    <p class="label">Toroid, brand kit and design system</p>
-    <h1>One glider. One blue.</h1>
-    <p>The mark, the colour, the type, the space and the parts the app is built from. Everything here is free to use when you write about Toroid.</p>
+    <p class="label">Sockeye, brand kit and design system</p>
+    <h1>One salmon. One blue.</h1>
+    <p>The mark, the colour, the type, the space and the parts the app is built from. Everything here is free to use when you write about Sockeye.</p>
   </header>
 
   <section aria-labelledby="mark-h">
     <p class="label">The mark</p>
-    <h2 id="mark-h">A glider</h2>
-    <p class="intro">Five cells that walk across the board forever. On Toroid the board has no edges, so the glider never falls off: it leaves on the right and comes back on the left. One bold white glyph on a blue tile, no text, no outline.</p>
+    <h2 id="mark-h">A salmon</h2>
+    <p class="intro">A sockeye salmon made of live cells. Salmon leave their river and come back to where they started. So does everything on this board: it goes off the right edge and comes back on the left.</p>
     <div class="marks">
-      <figure><img src="icon-1024.png" width="160" height="160" alt="The Toroid icon at 160 pixels"><figcaption>160</figcaption></figure>
-      <figure><img src="icon-1024.png" width="64" height="64" alt="The Toroid icon at 64 pixels"><figcaption>64</figcaption></figure>
-      <figure><img src="icon-1024.png" width="29" height="29" alt="The Toroid icon at 29 pixels"><figcaption>29</figcaption></figure>
-      <figure><img src="/icon.svg" width="16" height="16" alt="The Toroid favicon at 16 pixels"><figcaption>16</figcaption></figure>
+      <figure><img src="icon-1024.png" width="160" height="160" alt="The Sockeye icon at 160 pixels"><figcaption>160</figcaption></figure>
+      <figure><img src="icon-1024.png" width="64" height="64" alt="The Sockeye icon at 64 pixels"><figcaption>64</figcaption></figure>
+      <figure><img src="icon-1024.png" width="29" height="29" alt="The Sockeye icon at 29 pixels"><figcaption>29</figcaption></figure>
+      <figure><img src="/icon.svg" width="16" height="16" alt="The Sockeye favicon at 16 pixels"><figcaption>16</figcaption></figure>
     </div>
     <div class="mark-on">
       <div class="on-accent"><i aria-label="The glyph on the blue tile" role="img"></i></div>
@@ -105,15 +106,15 @@ footer { padding: var(--sp-7) 0; text-align: center; font-size: 13px; color: var
   <section aria-labelledby="colour-h">
     <p class="label">Colour</p>
     <h2 id="colour-h">Blue, and paper</h2>
-    <p class="intro">Blue is the only colour Toroid owns. It marks live cells, actions, links and the icon. The rest is paper and ink.</p>
+    <p class="intro">Blue is the only colour Sockeye owns. It marks live cells, actions, links and the water in the icon. The salmon keeps its own red and green. The rest is paper and ink.</p>
     <div class="grid">
       <div class="card"><div class="sw" style="background:#1d5bd6"></div><b>Accent</b><small><code>#1d5bd6</code>, white on it is 5.8:1. Buttons, live cells.</small></div>
       <div class="card"><div class="sw" style="background:#5b8cff"></div><b>Accent light</b><small><code>#5b8cff</code>. The accent in dark mode, the top of the icon.</small></div>
       <div class="card"><div class="sw" style="background:#1646a8"></div><b>Accent deep</b><small><code>#1646a8</code>. Links on white, pressed states.</small></div>
       <div class="card"><div class="sw sw-grad"></div><b>Icon gradient</b><small><code>#5b8cff</code> to <code>#1d5bd6</code>, top to bottom.</small></div>
-      <div class="card"><div class="sw" style="background:#fff"></div><b>Paper</b><small><code>#ffffff</code> light, <code>#1c1a17</code> dark.</small></div>
-      <div class="card"><div class="sw" style="background:#f5f5f7"></div><b>Surface</b><small><code>#f5f5f7</code> light, <code>#26231f</code> dark. Toolbars.</small></div>
-      <div class="card"><div class="sw" style="background:#e5e5ea"></div><b>Grid</b><small><code>#e5e5ea</code> light, <code>#3a352e</code> dark. Board lines, rules.</small></div>
+      <div class="card"><div class="sw" style="background:#fff"></div><b>Paper</b><small><code>#ffffff</code> light, <code>#111111</code> dark.</small></div>
+      <div class="card"><div class="sw" style="background:#f5f5f7"></div><b>Surface</b><small><code>#f5f5f7</code> light, <code>#1c1c1e</code> dark. Toolbars.</small></div>
+      <div class="card"><div class="sw" style="background:#e5e5ea"></div><b>Grid</b><small><code>#e5e5ea</code> light, <code>#2c2c2e</code> dark. Board lines, rules.</small></div>
       <div class="card"><div class="sw" style="background:#1c1d22"></div><b>Ink</b><small><code>#1c1d22</code> light, <code>#f5f0e4</code> dark.</small></div>
     </div>
   </section>
@@ -161,11 +162,11 @@ footer { padding: var(--sp-7) 0; text-align: center; font-size: 13px; color: var
       <a href="/icon.svg" download><span>Icon, SVG</span><span>Flat, for READMEs and press</span></a>
       <a href="mark.svg" download><span>Glyph, SVG</span><span>currentColor, on your own background</span></a>
       <a href="tokens.css" download><span>Tokens, CSS</span><span>The accent and its ring</span></a>
-      <a href="https://github.com/nulljosh/toroid/blob/main/brand/BRAND.md"><span>BRAND.md</span><span>The same rules, as text</span></a>
+      <a href="https://github.com/nulljosh/sockeye/blob/main/brand/BRAND.md"><span>BRAND.md</span><span>The same rules, as text</span></a>
     </div>
   </section>
 </main>
-<footer>Toroid &middot; <a href="/">toroid.jaybulb.com</a> &middot; <a href="/privacy.html">Privacy</a></footer>
+<footer>Sockeye &middot; <a href="/">sockeye.jaybulb.com</a> &middot; <a href="/privacy.html">Privacy</a></footer>
 <script src="/life.js"></script>
 <script>
 // A small live board, drawn exactly like the app: blue cells on a hairline grid.

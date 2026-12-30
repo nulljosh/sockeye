@@ -1,4 +1,4 @@
-// Footer band: Toroid's own things in a row (a glider, a blinker, the torus, a beehive, a block, the board), cut like a line engraving in plain 2D canvas. Faint rules
+// Footer band: Sockeye's own things in a row (a glider, a blinker, a salmon, a beehive, a block, the board), cut like a line engraving in plain 2D canvas. Faint rules
 // run across the band; inside the glyphs they thicken, and thicken again on the edge facing away from the light, so the
 // glyphs look cut into the page. Drawn once per size and theme. Same engine as the Hermes landing; only the glyphs differ.
 (function () {
@@ -14,9 +14,10 @@
       for (var i = 0; i < 3; i++) c.fillRect(22 + i * 20, 42, 17, 17);
       c.globalAlpha = .35; c.fillRect(42, 22, 17, 17); c.fillRect(42, 62, 17, 17); c.globalAlpha = 1;
     },
-    function (c) { // the torus the board wraps onto
-      c.lineWidth = 9; c.beginPath(); c.ellipse(50, 50, 38, 22, 0, 0, 7); c.stroke();
-      c.beginPath(); c.ellipse(50, 47, 15, 6, 0, 0, 7); c.stroke();
+    function (c) { // the salmon, in cells
+      ['X..XXX..', 'XX.XX.X.', '.XXXXXXX', 'XX.XXXX.', 'X..XXX..'].forEach(function (r, y) {
+        for (var x = 0; x < r.length; x++) if (r[x] === 'X') c.fillRect(2 + x * 12, 20 + y * 12, 10.5, 10.5);
+      });
     },
     function (c) { // a beehive, a still life
       [[1,0],[2,0],[0,1],[3,1],[1,2],[2,2]].forEach(function (p) { c.fillRect(14 + p[0] * 18, 28 + p[1] * 18, 15, 15); });

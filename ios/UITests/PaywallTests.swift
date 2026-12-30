@@ -7,7 +7,7 @@ import XCTest
 @MainActor
 final class PaywallTests: XCTestCase {
     // The app's own words and the way to its Get Pro button. The rest is the same in every app.
-    private let proName = "Toroid Pro", plans = "Toroid", yearly = "com.heyitsmejosh.conway.pro.yearly"
+    private let proName = "Sockeye Pro", plans = "Sockeye", yearly = "com.heyitsmejosh.conway.pro.yearly"
 
     /// A fresh launch, on the screen with the Get Pro button.
     private func openPro() { launch(["-options", "YES"]) }

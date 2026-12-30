@@ -3,9 +3,11 @@
 ![version](https://img.shields.io/badge/version-v1.0.0-blue) ![license](https://img.shields.io/badge/license-MIT-green)
 
 
-**Live:** https://toroid.jaybulb.com
+**Live:** https://sockeye.jaybulb.com
 
-Toroid is Conway's Game of Life on a wrapping board. Web, iOS, macOS, and a standalone watchOS companion. App Store name and domain are Toroid; the bundle id keeps the conway name.
+Sockeye is Conway's Game of Life on a wrapping board. Web, iOS, macOS, and a standalone watchOS companion. App Store name and domain are Sockeye; the bundle id keeps the conway name.
+
+Formerly Toroid. Named after the sockeye salmon, which leaves its river and comes back to where it started, the way a glider does on this board.
 
 No accounts. No network. No storage. Just the rules, and a grid that wraps.
 
@@ -28,7 +30,7 @@ swiftc ios/Conway/Life.swift ios/Checks/main.swift -o /tmp/c && /tmp/c   # swift
 swiftc watchos/Models/Life.swift watchos/Checks/main.swift -o /tmp/w && /tmp/w   # watch engine check
 (cd ios && xcodegen generate && xcodebuild -scheme Conway -destination 'generic/platform=iOS Simulator' build)
 (cd macos && xcodegen generate && xcodebuild -scheme Conway build)
-(cd watchos && xcodegen generate && xcodebuild -scheme ToroidWatch -destination 'generic/platform=watchOS' build)
+(cd watchos && xcodegen generate && xcodebuild -scheme SockeyeWatch -destination 'generic/platform=watchOS' build)
 ```
 
 The grid is a torus. Patterns wrap at the edges. The engine exists more than once, because a
@@ -39,9 +41,9 @@ iOS and macOS engine is checked by `ios/Checks/main.swift`, which runs the same 
 ## Screenshots
 
 <p>
-<img src="screenshots/mac-gun.png" width="270" alt="Toroid on Mac, a Gosper gun firing gliders">
-<img src="screenshots/ipad13-pulsar.png" width="270" alt="Toroid on iPad, a pulsar">
-<img src="screenshots/iphone65-gun.png" width="180" alt="Toroid on iPhone, a Gosper gun">
+<img src="screenshots/mac-gun.png" width="270" alt="Sockeye on Mac, a Gosper gun firing gliders">
+<img src="screenshots/ipad13-pulsar.png" width="270" alt="Sockeye on iPad, a pulsar">
+<img src="screenshots/iphone65-gun.png" width="180" alt="Sockeye on iPhone, a Gosper gun">
 </p>
 
 ## Architecture

@@ -2,12 +2,12 @@ import SwiftUI
 
 extension ProPlan {
     static let app = ProPlan(
-        name: "Toroid Pro", base: "com.heyitsmejosh.conway.pro", firstVersion: "1.1.0", firstBuild: "202612182000",
+        name: "Sockeye Pro", base: "com.heyitsmejosh.conway.pro", firstVersion: "1.1.0", firstBuild: "202612182000",
         symbol: "square.grid.3x3.fill",
         points: [("Six more rules, from HighLife to Day and Night", "dice"),
                  ("Colours for your board, rainbow included", "paintpalette")],
         alwaysFree: "Conway's Life, drawing, every pattern, random boards and speed stay free.",
-        privacy: URL(string: "https://toroid.jaybulb.com/privacy.html")!)
+        privacy: URL(string: "https://sockeye.jaybulb.com/privacy.html")!)
 }
 
 /// What colour living cells are.
@@ -26,7 +26,7 @@ enum CellColour: String, CaseIterable, Identifiable {
     }
 }
 
-/// The rule and the colour. The first of each is free, the rest are Toroid Pro.
+/// The rule and the colour. The first of each is free, the rest are Sockeye Pro.
 struct OptionsView: View {
     @AppStorage("rule") private var rule = Rule.life
     @AppStorage("colour") private var colour = CellColour.blue

@@ -12,7 +12,7 @@
     {
       "id": "22724521",
       "localizations": [],
-      "name": "Toroid Pro",
+      "name": "Sockeye Pro",
       "subscriptions": [
         {
           "adHocOffers": [],
@@ -29,13 +29,13 @@
           "localizations": [
             {
               "description": "More rules and board colours",
-              "displayName": "Toroid Pro Yearly",
+              "displayName": "Sockeye Pro Yearly",
               "locale": "en_US"
             }
           ],
           "productID": "com.heyitsmejosh.conway.pro.yearly",
           "recurringSubscriptionPeriod": "P1Y",
-          "referenceName": "Toroid Pro Yearly",
+          "referenceName": "Sockeye Pro Yearly",
           "subscriptionGroupID": "22724521",
           "type": "RecurringSubscription",
           "winbackOffers": []
@@ -55,13 +55,13 @@
           "localizations": [
             {
               "description": "More rules and board colours",
-              "displayName": "Toroid Pro Monthly",
+              "displayName": "Sockeye Pro Monthly",
               "locale": "en_US"
             }
           ],
           "productID": "com.heyitsmejosh.conway.pro.monthly",
           "recurringSubscriptionPeriod": "P1M",
-          "referenceName": "Toroid Pro Monthly",
+          "referenceName": "Sockeye Pro Monthly",
           "subscriptionGroupID": "22724521",
           "type": "RecurringSubscription",
           "winbackOffers": []
