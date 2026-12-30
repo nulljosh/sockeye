@@ -12,6 +12,27 @@ settings:
     CURRENT_PROJECT_VERSION: "202612182000"
 
 targets:
+  # The watch app, inside the iPhone app.
+  ToroidWatch:
+    type: application
+    platform: watchOS
+    deploymentTarget: "10.0"
+    sources:
+      - path: ../watchos
+        excludes: ["*.xcodeproj", "*.yml", "*.md", "*.svg", "*.entitlements", "Checks"]
+    settings:
+      base:
+        PRODUCT_NAME: Toroid
+        PRODUCT_BUNDLE_IDENTIFIER: com.heyitsmejosh.conway.watchos
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Toroid
+        INFOPLIST_KEY_WKCompanionAppBundleIdentifier: com.heyitsmejosh.conway
+        INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        DEVELOPMENT_TEAM: QMM486NPYC
+        CODE_SIGN_STYLE: Automatic
+        SKIP_INSTALL: YES
+
   Conway:
     type: application
     platform: iOS
@@ -32,6 +53,8 @@ targets:
         # Without an entitlements file the signed bundle carries no
         # application-identifier while the embedded profile does — ITMS-90886.
         CODE_SIGN_ENTITLEMENTS: Conway.entitlements
+    dependencies:
+      - target: ToroidWatch
 
   # Buys Toroid Pro from a local test store. Run by .github/workflows/test.yml.
   ToroidUITests:

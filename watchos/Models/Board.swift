@@ -28,7 +28,7 @@ final class Board: ObservableObject {
         timer?.invalidate()
         running = true
         timer = Timer.scheduledTimer(withTimeInterval: 1 / speed, repeats: true) { [weak self] _ in
-            Task { @MainActor in self?.life.step() }
+            Task { @MainActor [weak self] in self?.life.step() }
         }
     }
 
